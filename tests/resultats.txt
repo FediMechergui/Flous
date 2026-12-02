@@ -1,0 +1,21 @@
+OK - Solde initial nul
+OK - Conversion exacte des millimes
+OK - Point décimal accepté
+OK - Affichage français en TND
+OK - Montant vide rejeté
+OK - Montant négatif rejeté
+OK - Quatre décimales rejetées
+OK - Notation scientifique rejetée
+OK - Dépassement numérique rejeté
+OK - Calcul du solde après deux dépenses
+OK - Dépense supérieure au solde rejetée
+OK - Dépense nulle rejetée
+OK - Libellé vide rejeté
+OK - Montant de départ insuffisant rejeté
+OK - Suppression restitue le montant
+OK - Dépense égale au solde acceptée
+OK - Tâche vide rejetée
+OK - Nouvelle tâche non cochée
+OK - Tâche cochée
+OK - Suppression de tâche
+20 vérifications réussies.

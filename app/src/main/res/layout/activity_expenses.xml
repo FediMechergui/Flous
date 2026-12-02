@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="16dp" android:paddingBottom="16dp" android:background="@color/background" android:focusableInTouchMode="true">
+  <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="4" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+      <Button android:id="@+id/backButton" style="@style/SecondaryButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="‹  Portefeuille" android:layout_marginBottom="10dp"/>
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Heading" android:text="Dépenses"/>
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Subheading" android:text="Disponible : 0,000 TND" android:id="@+id/availableText" android:layout_marginTop="5dp"/>
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Subheading" android:text="Nouvelle dépense" android:layout_marginTop="14dp"/>
+      <EditText android:id="@+id/expenseName" style="@style/Field" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Libellé (ex. : déjeuner)" android:inputType="textCapSentences" android:maxLength="60" android:layout_marginTop="8dp"/>
+      <EditText android:id="@+id/expenseAmount" style="@style/Field" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Montant en TND" android:inputType="numberDecimal" android:digits="0123456789,." android:layout_marginTop="8dp"/>
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/HintText" android:text="Catégorie" android:layout_marginTop="10dp"/>
+      <RadioGroup android:id="@+id/categoryGroup" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="2dp" android:checkedButton="@+id/catFood">
+        <RadioButton android:id="@+id/catFood" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:text="Repas" android:textSize="13sp"/>
+        <RadioButton android:id="@+id/catTransport" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:text="Trajet" android:textSize="13sp"/>
+        <RadioButton android:id="@+id/catLeisure" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:text="Loisir" android:textSize="13sp"/>
+        <RadioButton android:id="@+id/catOther" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:text="Autre" android:textSize="13sp"/>
+      </RadioGroup>
+      <Button android:id="@+id/addExpense" style="@style/PrimaryButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Ajouter la dépense" android:layout_marginTop="8dp"/>
+    </LinearLayout>
+  </ScrollView>
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Subheading" android:text="Historique" android:layout_marginTop="12dp"/>
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/HintText" android:text="Touchez une dépense pour la supprimer." android:layout_marginTop="4dp"/>
+  <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="2" android:layout_marginTop="8dp" android:background="@drawable/bg_card">
+    <ListView android:id="@+id/expenseList" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@color/line" android:dividerHeight="1dp"/>
+    <TextView android:id="@+id/emptyExpenses" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:padding="12dp" android:text="Aucune dépense enregistrée." android:textColor="@color/muted" android:textSize="13sp"/>
+  </FrameLayout>
+</LinearLayout>

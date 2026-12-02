@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/expenseRowText" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="64dp" android:padding="12dp" android:gravity="center_vertical" android:textColor="@color/ink" android:textSize="15sp"/>

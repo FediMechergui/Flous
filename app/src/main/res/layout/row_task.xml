@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<CheckedTextView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/taskRowText" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="58dp" android:padding="12dp" android:gravity="center_vertical" android:checkMark="?android:attr/listChoiceIndicatorMultiple" android:checkMarkTint="@color/green" android:textColor="@color/ink" android:textSize="15sp"/>
