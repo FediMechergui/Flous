@@ -2,7 +2,9 @@
 
 Combien reste-t-il dans mon portefeuille après mes achats ? L’application suit les dépenses en dinars tunisiens (TND) et propose une liste de tâches, en français et hors ligne.
 
-**Android 6.0 ou version ultérieure** · [Télécharger l’APK v1.0.0](https://github.com/FediMechergui/Flous/releases/download/v1.0.0/Flous-v1.0.0.apk) · [Rapport de présentation (PDF, 5 pages)](docs/Flous_Rapport.pdf)
+**Android 6.0 ou version ultérieure** · [Télécharger l’APK v1.0.0](https://github.com/FediMechergui/Flous/releases/download/v1.0.0/Flous-v1.0.0.apk)
+
+Le [rapport de projet (Word, 6 pages)](docs/Flous_Rapport_ISIMa.docx) et la [soutenance (PowerPoint, 10 diapositives)](docs/Flous_Soutenance_ISIMa.pptx) présentent les besoins, la conception UML, les trois interfaces et les tests de Flous.
 
 ## Les trois écrans
 
